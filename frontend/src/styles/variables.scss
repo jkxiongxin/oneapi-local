@@ -1,0 +1,52 @@
+// CSS 变量定义
+:root {
+  // 主题色彩
+  --primary-color: #409eff;
+  --success-color: #67c23a;
+  --warning-color: #e6a23c;
+  --danger-color: #f56c6c;
+  --info-color: #909399;
+
+  // 布局尺寸
+  --header-height: 60px;
+  --sidebar-width: 240px;
+  --sidebar-collapsed-width: 64px;
+  --footer-height: 60px;
+
+  // 边距和间距
+  --base-padding: 16px;
+  --base-margin: 16px;
+  --card-padding: 20px;
+  --form-item-margin: 18px;
+
+  // 边框和圆角
+  --border-radius: 4px;
+  --border-radius-small: 2px;
+  --border-radius-large: 8px;
+  --border-color: #dcdfe6;
+
+  // 阴影
+  --box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  --box-shadow-light: 0 2px 4px rgba(0, 0, 0, 0.12), 0 0 6px rgba(0, 0, 0, 0.04);
+
+  // 过渡动画
+  --transition-base: all 0.3s ease;
+  --transition-fast: all 0.2s ease;
+  --transition-slow: all 0.5s ease;
+
+  // Z-index层级
+  --z-index-header: 1000;
+  --z-index-sidebar: 900;
+  --z-index-drawer: 1100;
+  --z-index-modal: 2000;
+  --z-index-message: 3000;
+}
+
+// 暗色主题变量
+.dark {
+  --primary-color: #409eff;
+  --success-color: #67c23a;
+  --warning-color: #e6a23c;
+  --danger-color: #f56c6c;
+  --info-color: #909399;
+}

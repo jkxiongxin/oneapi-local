@@ -1,0 +1,359 @@
+// 通用组件样式
+
+// 页面头部组件
+.page-header-component {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 16px 20px;
+  background-color: var(--el-bg-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow-light);
+
+  .header-left {
+    display: flex;
+    align-items: center;
+
+    .header-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--el-text-color-primary);
+      margin: 0;
+    }
+
+    .header-subtitle {
+      font-size: 14px;
+      color: var(--el-text-color-secondary);
+      margin-left: 12px;
+    }
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+}
+
+// 搜索框组件
+.search-box {
+  .el-input {
+    .el-input__wrapper {
+      border-radius: 20px;
+    }
+
+    .el-input__prefix {
+      .el-input__prefix-inner {
+        .el-icon {
+          color: var(--el-text-color-placeholder);
+        }
+      }
+    }
+  }
+}
+
+// 状态标签组件
+.status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+
+  .status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+  }
+
+  &.success {
+    background-color: var(--el-color-success-light-9);
+    color: var(--el-color-success);
+
+    .status-dot {
+      background-color: var(--el-color-success);
+    }
+  }
+
+  &.warning {
+    background-color: var(--el-color-warning-light-9);
+    color: var(--el-color-warning);
+
+    .status-dot {
+      background-color: var(--el-color-warning);
+    }
+  }
+
+  &.danger {
+    background-color: var(--el-color-danger-light-9);
+    color: var(--el-color-danger);
+
+    .status-dot {
+      background-color: var(--el-color-danger);
+    }
+  }
+
+  &.info {
+    background-color: var(--el-color-info-light-9);
+    color: var(--el-color-info);
+
+    .status-dot {
+      background-color: var(--el-color-info);
+    }
+  }
+}
+
+// 数据表格组件
+.data-table {
+  .table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--el-border-color-lighter);
+
+    .table-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--el-text-color-primary);
+    }
+
+    .table-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+  }
+
+  .table-content {
+    .el-table {
+      border: none;
+
+      .el-table__header {
+        th {
+          background-color: var(--el-fill-color-lighter);
+          border: none;
+        }
+      }
+
+      .el-table__body {
+        tr {
+          &:hover {
+            background-color: var(--el-fill-color-lighter);
+          }
+        }
+
+        td {
+          border: none;
+        }
+      }
+    }
+  }
+
+  .table-footer {
+    padding: 16px 20px;
+    border-top: 1px solid var(--el-border-color-lighter);
+    display: flex;
+    justify-content: center;
+  }
+}
+
+// 统计卡片组件
+.stat-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+
+  .stat-card {
+    background-color: var(--el-bg-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow-light);
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background-color: var(--primary-color);
+    }
+
+    &.success::before {
+      background-color: var(--el-color-success);
+    }
+
+    &.warning::before {
+      background-color: var(--el-color-warning);
+    }
+
+    &.danger::before {
+      background-color: var(--el-color-danger);
+    }
+
+    &.info::before {
+      background-color: var(--el-color-info);
+    }
+
+    .stat-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+
+      .stat-title {
+        font-size: 14px;
+        color: var(--el-text-color-secondary);
+        font-weight: 500;
+      }
+
+      .stat-icon {
+        font-size: 20px;
+        color: var(--el-text-color-placeholder);
+      }
+    }
+
+    .stat-value {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--el-text-color-primary);
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .stat-change {
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+
+      &.positive {
+        color: var(--el-color-success);
+      }
+
+      &.negative {
+        color: var(--el-color-danger);
+      }
+
+      .change-icon {
+        font-size: 10px;
+      }
+    }
+  }
+}
+
+// 表单组件
+.form-container {
+  background-color: var(--el-bg-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow-light);
+  padding: 24px;
+
+  .form-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--el-text-color-primary);
+    margin-bottom: 24px;
+  }
+
+  .form-section {
+    margin-bottom: 32px;
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--el-text-color-primary);
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--el-border-color-lighter);
+    }
+  }
+
+  .form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding-top: 24px;
+    border-top: 1px solid var(--el-border-color-lighter);
+    margin-top: 32px;
+
+    .el-button {
+      min-width: 100px;
+    }
+  }
+}
+
+// 空状态组件
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--el-text-color-secondary);
+
+  .empty-icon {
+    font-size: 64px;
+    color: var(--el-text-color-placeholder);
+    margin-bottom: 16px;
+  }
+
+  .empty-title {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  .empty-description {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+}
+
+// 加载骨架屏
+.skeleton-item {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: var(--border-radius);
+
+  &.skeleton-title {
+    height: 20px;
+    width: 40%;
+    margin-bottom: 12px;
+  }
+
+  &.skeleton-text {
+    height: 16px;
+    width: 100%;
+    margin-bottom: 8px;
+
+    &:last-child {
+      width: 60%;
+    }
+  }
+
+  &.skeleton-button {
+    height: 32px;
+    width: 80px;
+  }
+
+  &.skeleton-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

@@ -1,0 +1,235 @@
+// Element Plus 样式定制
+
+// 表格样式
+.el-table {
+  .el-table__header-wrapper {
+    .el-table__header {
+      th {
+        background-color: var(--el-fill-color-lighter);
+        color: var(--el-text-color-primary);
+        font-weight: 500;
+      }
+    }
+  }
+
+  .el-table__row {
+    &:hover {
+      background-color: var(--el-fill-color-lighter);
+    }
+  }
+
+  // 状态列样式
+  .status-cell {
+    .el-tag {
+      border: none;
+      font-weight: 500;
+    }
+  }
+
+  // 操作列样式
+  .action-cell {
+    .el-button {
+      margin-right: 8px;
+      
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+  }
+}
+
+// 表单样式
+.el-form {
+  .el-form-item {
+    margin-bottom: var(--form-item-margin);
+
+    .el-form-item__label {
+      font-weight: 500;
+      color: var(--el-text-color-primary);
+    }
+
+    .el-form-item__content {
+      .el-input,
+      .el-select,
+      .el-textarea {
+        width: 100%;
+      }
+    }
+  }
+
+  // 表单按钮组
+  .form-actions {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--el-border-color-lighter);
+    margin-top: 20px;
+
+    .el-button {
+      margin: 0 8px;
+      min-width: 80px;
+    }
+  }
+}
+
+// 卡片样式
+.el-card {
+  border: 1px solid var(--el-border-color-lighter);
+  box-shadow: var(--box-shadow-light);
+
+  .el-card__header {
+    border-bottom: 1px solid var(--el-border-color-lighter);
+    background-color: var(--el-fill-color-blank);
+    font-weight: 500;
+  }
+
+  .el-card__body {
+    padding: var(--card-padding);
+  }
+}
+
+// 标签页样式
+.el-tabs {
+  .el-tabs__header {
+    margin-bottom: 20px;
+
+    .el-tabs__nav-wrap {
+      &::after {
+        background-color: var(--el-border-color-lighter);
+      }
+    }
+
+    .el-tabs__item {
+      font-weight: 500;
+      
+      &.is-active {
+        color: var(--primary-color);
+      }
+    }
+  }
+}
+
+// 分页样式
+.el-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  padding: 20px 0;
+
+  .el-pagination__sizes {
+    margin-right: 20px;
+  }
+
+  .el-pagination__jump {
+    margin-left: 20px;
+  }
+}
+
+// 抽屉样式
+.el-drawer {
+  .el-drawer__header {
+    border-bottom: 1px solid var(--el-border-color-lighter);
+    padding: 16px 20px;
+    margin-bottom: 0;
+
+    .el-drawer__title {
+      font-size: 16px;
+      font-weight: 600;
+    }
+  }
+
+  .el-drawer__body {
+    padding: 20px;
+  }
+}
+
+// 对话框样式
+.el-dialog {
+  .el-dialog__header {
+    border-bottom: 1px solid var(--el-border-color-lighter);
+    padding: 16px 20px;
+
+    .el-dialog__title {
+      font-size: 16px;
+      font-weight: 600;
+    }
+  }
+
+  .el-dialog__body {
+    padding: 20px;
+  }
+
+  .el-dialog__footer {
+    border-top: 1px solid var(--el-border-color-lighter);
+    padding: 16px 20px;
+    text-align: right;
+
+    .el-button {
+      margin-left: 12px;
+    }
+  }
+}
+
+// 加载状态样式
+.el-loading-mask {
+  background-color: rgba(255, 255, 255, 0.8);
+
+  .el-loading-spinner {
+    .el-loading-text {
+      color: var(--primary-color);
+      font-weight: 500;
+    }
+  }
+}
+
+// 空状态样式
+.el-empty {
+  .el-empty__description {
+    color: var(--el-text-color-secondary);
+  }
+}
+
+// 统计卡片样式
+.stat-card {
+  .el-card__body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px;
+  }
+
+  .stat-content {
+    flex: 1;
+
+    .stat-title {
+      font-size: 14px;
+      color: var(--el-text-color-secondary);
+      margin-bottom: 4px;
+    }
+
+    .stat-value {
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--el-text-color-primary);
+      line-height: 1.2;
+    }
+
+    .stat-change {
+      font-size: 12px;
+      margin-top: 4px;
+
+      &.positive {
+        color: var(--el-color-success);
+      }
+
+      &.negative {
+        color: var(--el-color-danger);
+      }
+    }
+  }
+
+  .stat-icon {
+    font-size: 32px;
+    opacity: 0.3;
+  }
+}
